@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+numpy
+sqlalchemy
+mysql-connector-python
+mlxtend
+python-multipart
+pydantic
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv

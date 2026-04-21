@@ -1,0 +1,4 @@
+Order_ID,Product_Name,Customer_Name,Quantity,Unit_Price,Country,City,Order_Date
+1001,Widget A,John Doe,5,100.5,United States,New York,2024-01-15
+1002,Widget B,Jane Smith,10,200.75,Canada,Toronto,2024-02-20
+1003,Gadget X,Bob Johnson,3,150.0,United Kingdom,London,2024-03-10
